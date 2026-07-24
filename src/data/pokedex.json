@@ -1,0 +1,89 @@
+[
+  {
+    "id": 22,
+    "name": "fearow",
+    "height": 12,
+    "weight": 380,
+    "types": [
+      "normal",
+      "flying"
+    ],
+    "firstMove": "razor-wind",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/22.png",
+    "savedAt": "Thu Jul 23 2026 06:19:32 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "height": 4,
+    "weight": 60,
+    "types": [
+      "electric"
+    ],
+    "firstMove": "mega-punch",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+    "savedAt": "Thu Jul 23 2026 06:19:49 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "height": 10,
+    "weight": 130,
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "firstMove": "swords-dance",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png",
+    "savedAt": "Thu Jul 23 2026 06:21:59 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "height": 6,
+    "weight": 85,
+    "types": [
+      "fire"
+    ],
+    "firstMove": "mega-punch",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+    "savedAt": "Thu Jul 23 2026 16:25:26 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "height": 5,
+    "weight": 90,
+    "types": [
+      "water"
+    ],
+    "firstMove": "mega-punch",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+    "savedAt": "Thu Jul 23 2026 16:25:27 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 30,
+    "name": "nidorina",
+    "height": 8,
+    "weight": 200,
+    "types": [
+      "poison"
+    ],
+    "firstMove": "scratch",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/30.png",
+    "savedAt": "Fri Jul 24 2026 18:50:33 GMT-0400 (hora de Bolivia)"
+  },
+  {
+    "id": 31,
+    "name": "nidoqueen",
+    "height": 13,
+    "weight": 600,
+    "types": [
+      "poison",
+      "ground"
+    ],
+    "firstMove": "mega-punch",
+    "sprite": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/31.png",
+    "savedAt": "Fri Jul 24 2026 18:56:11 GMT-0400 (hora de Bolivia)"
+  }
+]
